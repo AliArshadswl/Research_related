@@ -3,7 +3,7 @@
 >
 > **Domain Focus:** Deep learning, wearable sensing, HAR, efficient architectures, self-supervised learning.
 >
-> **Last Updated:** June 2026 · Maintained by: [your name/team]
+> **Last Updated:** June 2026 · Maintained by: Muhammad Ali Arshad, SIAT
 
 ---
 
